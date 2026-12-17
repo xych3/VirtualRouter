@@ -1,0 +1,15 @@
+{
+  "name": "virtual-router-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "monitor": "node src/console.mjs",
+    "start": "node src/console.mjs --tun",
+    "status": "node src/setup.mjs status"
+  }
+}

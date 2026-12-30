@@ -1,0 +1,116 @@
+{
+  "dashboard": {
+    "cols": 124,
+    "rows": 30,
+    "frame": "3e5caf59f6a63da88bd700480ec150ea3d767b26323aeee0719e998967b2ab60",
+    "png": "8973cf83cbdbfe7c964c58f6cd370516ea11a472703c7d47257bc881ab0282ae"
+  },
+  "origins": {
+    "cols": 136,
+    "rows": 35,
+    "frame": "6483e446cd656dd4be162a7bf6a1787f1fa2a420b6300ae02637a3e303c7fca0",
+    "png": "d989bd67c41139368b6feb9f6f8cadcd97f0f0467f7d30d9c2bcc5d0b54715f5"
+  },
+  "history": {
+    "cols": 124,
+    "rows": 24,
+    "frame": "b0ae4baa615d6deca614c8d509b4a84ff026f8bae225e544748e673db2b5e34b",
+    "png": "13b9b14f5f5e87871be2272424dc71f108b1b74b73e740826edc746b9694b099"
+  },
+  "trend": {
+    "cols": 106,
+    "rows": 20,
+    "frame": "2e607c50fce334e13e9ad75853b78412967bbcb7386423fd23551f2f20cd2373",
+    "png": "4adfb7b2b2bd21f2ebac28bf802ddb309b2108332f91b19ef6416970f0a78ead"
+  },
+  "exits": {
+    "cols": 124,
+    "rows": 16,
+    "frame": "a1afbfe7bf69ec63321337dd2fb38c3fd5b429d2d5ab4b86ad45f1f3725f5eda",
+    "png": "b3357f4e3aa82d1d66469c05977e05cde9b2489faf0c379d5848e59bb607e6e0"
+  },
+  "connections": {
+    "cols": 124,
+    "rows": 32,
+    "frame": "740bc2e95391c4643f9edf576004dd87f2a2353d9a6e5604181aacf318bd15d6",
+    "png": "39eb93f84fb60b0289fb2286a001b25a2b45077b55cab19e058fdbd3d9d2c091"
+  },
+  "routes": {
+    "cols": 124,
+    "rows": 22,
+    "frame": "c4d50e6c2a1271e3ec2c055b1470c91be6efbe78f07d80e134af00912c94cb30",
+    "png": "c56ae91fe3edce0e936929305814f1dcf7388f1a9ef8cebe05cd28c5f950b522"
+  },
+  "settings": {
+    "cols": 138,
+    "rows": 45,
+    "frame": "8e8ea005e387e9869485918af8974a444fb85502c89a07358a549705c9fed710",
+    "png": "b707b93e4468a65d63bab846c09931878b789e61a0b520f9b9fbb02fe4e16ffe"
+  },
+  "policy": {
+    "cols": 124,
+    "rows": 19,
+    "frame": "e4ed77ab6da92b8bd3ed3a4e2474eb3d46fe44e09743f2696e25dfdc532ebace",
+    "png": "310e25c4a80e5d4a3bd848946a11fa131419dcf29cef51979fdae0e67b065bfc"
+  },
+  "process": {
+    "cols": 124,
+    "rows": 25,
+    "frame": "54787ec085ec6d06086fd336dd3b6a4417c684ab5679e3bb9332f10f16cc3a12",
+    "png": "b3055b354cf0cb9b690119a168d4860dcae5e6eaae263ee141b18adbd015ff6b"
+  },
+  "help": {
+    "cols": 124,
+    "rows": 32,
+    "frame": "3105a01ef821d88bb4fc9cbf7d5418e4f59f28e2b686e172081a30d4ba62f05b",
+    "png": "a59220ce22ff86bab36f8352b78878e7b82696c8f63b8b3c1880f01c391bf951"
+  },
+  "startup": {
+    "cols": 96,
+    "rows": 15,
+    "frame": "8efc3dc8dd2da896a4948c3d096e81b0b868dc7fc0ccdca0b40f484e94b360fc",
+    "png": "29719499e3c8f474b0a7f9dd1bfb49963a4614388641fd072f58995c7bcff811"
+  },
+  "retry": {
+    "cols": 96,
+    "rows": 13,
+    "frame": "d2dab9132effa5a904c5be45843a5ad149145562f84cdbdbfd934140e6cd5d0d",
+    "png": "17c61b494f136410f6b7f6d4ea9c57b3cff0c81243001aaf285fa4cc49359944"
+  },
+  "confirm": {
+    "cols": 124,
+    "rows": 18,
+    "frame": "d01be9d6df249c9dac6f1ed51a26928428a801ec9aa37fed6a2b55780d802b47",
+    "png": "134635742a52893a154b9d18e26ecec34055368f0931c959655ec1f25c570a7b"
+  },
+  "measure": {
+    "cols": 124,
+    "rows": 16,
+    "frame": "a48aac21a7c2ba08fcf22d1f4b1b317e2b0421f0de9906b12660c9d03f4b25d4",
+    "png": "dbf1d51f40026b69bd2b0ddf3dfdaecc4b2db675ba12bdc26775ce92c0a97da5"
+  },
+  "readonly": {
+    "cols": 124,
+    "rows": 20,
+    "frame": "48f182ee01f007ad37ab137d23241365ace544456162590b0a8ef36374535b8b",
+    "png": "db317ac4989912efd7d911f34c7e6cb68f34453b0cfbdabd646bb8421321d19f"
+  },
+  "search": {
+    "cols": 124,
+    "rows": 18,
+    "frame": "d9e17648cdb60e767326c376374bb17e04875d736f3633a9eda17014827bb9ac",
+    "png": "e02dbdcb2e58efc396eab69cda69dcf3f1c3f1b4baec502b149120f37a091a88"
+  },
+  "blocked": {
+    "cols": 96,
+    "rows": 11,
+    "frame": "b6832d8b6ef5c9f9e845fc76af334a8dfda9f5154aa78509b119ee29052e6342",
+    "png": "5fad1990bbb5c4bc44737746802f2b3b4c84d2ff3b333757b11b20c6be1165ef"
+  },
+  "clear": {
+    "cols": 124,
+    "rows": 20,
+    "frame": "17faa721fce652299213a2f0164e150437656b55a8d09af03eddbd0b9968a760",
+    "png": "0aa0f8bae2aeece4f14127f7517cb8b18bf0d42bf8b7b92e2b7a67659943f5d4"
+  }
+}

@@ -1,0 +1,10 @@
+# Hashes in scripts/runtime.sha256 cover exact bytes on Windows as well as Unix.
+* text=auto eol=lf
+*.mjs text eol=lf
+*.ps1 text eol=lf
+*.cs text eol=lf
+*.json text eol=lf
+*.sha256 text eol=lf
+*.png binary -eol
+*.md text eol=lf
+LICENSE text eol=lf

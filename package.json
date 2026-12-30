@@ -1,15 +1,19 @@
 {
   "name": "virtual-router-cli",
-  "version": "0.1.0",
+  "version": "1.0.0",
+  "description": "Peer-to-peer routing and traffic monitoring for Windows over Tailscale",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=24"
+    "node": ">=24.24.0"
   },
   "scripts": {
     "test": "node --test test/*.test.mjs",
-    "monitor": "node src/console.mjs",
-    "start": "node src/console.mjs --tun",
-    "status": "node src/setup.mjs status"
+    "monitor": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File ./VirtualRouter.ps1 Monitor",
+    "start": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File ./VirtualRouter.ps1 Start",
+    "status": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File ./VirtualRouter.ps1 Status",
+    "restart": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File ./VirtualRouter.ps1 Restart",
+    "stop": "powershell.exe -NoProfile -ExecutionPolicy Bypass -File ./VirtualRouter.ps1 Stop"
   }
 }

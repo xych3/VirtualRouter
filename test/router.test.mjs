@@ -1,21 +1,22 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {score,choose,config} from '../src/routes.mjs';
-import {Decisions,attachSwitch} from '../src/switch.mjs';
-import {layout} from '../src/screen.mjs';
+import {score,choose,config} from '../src/routing/routes.mjs';
+import {Decisions,attachSwitch} from '../src/routing/switch.mjs';
+import {cellSize} from '../src/ui/ui.mjs';
+import {layout} from '../src/ui/screen.mjs';
 import {readFileSync} from 'node:fs';
 
-test('availability and priority do not reward failure',()=>{
+test('unavailable routes cannot win and median sets latency score',()=>{
  const good=score('a',[{ok:true,ms:300,weight:4},{ok:false,weight:1}]);
  const fast=score('b',[{ok:false,weight:4},{ok:true,ms:5,weight:1}]);
- assert.ok(good.score>fast.score);
+ assert.ok(good.score<fast.score);
  const empty=[{name:'a',score:99,ok:0}];
  assert.equal(choose(empty,{}).name,'local');
  const list=[good,fast];
- let state=choose(list,{name:'b',since:1},10,100000);
+ let state=choose(list,{name:'a',since:1},10,100000);
  assert.equal(state.name,'b');
- assert.equal(choose(list,state,10,190000).name,'a');
- assert.equal(choose(list,{name:'missing'}).name,'a');
+ assert.equal(choose(list,state,10,190000).name,'b');
+ assert.equal(choose(list,{name:'missing'}).name,'b');
 });
 test('per endpoint route learning, confirmation, failure and expiry',()=>{
  const d=new Decisions(),k='192.0.2.1:443',a=['north','west','local'];
@@ -38,6 +39,7 @@ test('no second relay hop, only explicit source, local authenticated probes',asy
  const c={self:{ip:'100.75.0.1'},nic:'test-nic',dns:'192.0.2.1',ipv6:true};
  const peers=[{name:'west',port:22001,ip:'100.75.0.2',rx:'one',tx:'two'}];
  const p=config(c,peers,true),g=p.engine;
+ assert.equal(g.inbounds.find(x=>x.type==='tun').interface_name,'VirtualRouter');
  const r=g.route.rules.filter(x=>x.inbound?.includes('in-west'));
  assert.equal(r[0].action,'reject');assert.equal(r[1].outbound,'local');
  assert.deepEqual(r[1].source_ip_cidr,['100.75.0.2/32']);
@@ -56,7 +58,7 @@ test('console fits narrow and wide layouts',()=>{
  const s={self:'test',policy:{prefer:'test',bonus:12},routes:[],records:{test:{time:10,up:0,down:0,tx:0,rx:0,reroutes:0,hits:0,switches:0}}};
  for(const cols of [42,72,120]){
    const lines=layout(s,'OK',1,2,cols,30,12);
-   assert.ok(lines.every(x=>Array.from(x.text).reduce((n,ch)=>n+(ch.charCodeAt(0)>255?2:1),0)<cols));
+   assert.ok(lines.every(x=>Array.from(x.text).reduce((n,ch)=>n+cellSize(ch),0)<cols));
  }
 });
 test('public site profile is HTTPS and unique',()=>{

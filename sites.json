@@ -5,11 +5,6 @@
     4
   ],
   [
-    "ACM-DL",
-    "https://dl.acm.org/",
-    4
-  ],
-  [
     "DBLP",
     "https://dblp.org/",
     3
@@ -45,31 +40,6 @@
     2
   ],
   [
-    "ScienceDirect",
-    "https://www.sciencedirect.com/",
-    4
-  ],
-  [
-    "Nature",
-    "https://www.nature.com/",
-    4
-  ],
-  [
-    "Science",
-    "https://www.science.org/",
-    4
-  ],
-  [
-    "Springer",
-    "https://link.springer.com/",
-    3
-  ],
-  [
-    "Wiley",
-    "https://onlinelibrary.wiley.com/",
-    2
-  ],
-  [
     "PubMed",
     "https://pubmed.ncbi.nlm.nih.gov/",
     2
@@ -83,11 +53,6 @@
     "OpenAlex",
     "https://openalex.org/",
     1
-  ],
-  [
-    "SemanticScholar",
-    "https://www.semanticscholar.org/",
-    2
   ],
   [
     "GitHub",
